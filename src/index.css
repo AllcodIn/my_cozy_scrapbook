@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 13% 97%;
+    --foreground: 29 39% 17%;
+
+    --card: 20 20% 95%;
+    --card-foreground: 29 39% 17%;
+
+    --popover: 0 13% 97%;
+    --popover-foreground: 29 39% 17%;
+
+    --primary: 14 49% 54%;
+    --primary-foreground: 0 13% 97%;
+
+    --secondary: 20 20% 90%;
+    --secondary-foreground: 29 39% 17%;
+
+    --muted: 20 15% 92%;
+    --muted-foreground: 20 15% 45%;
+
+    --accent: 33 64% 60%;
+    --accent-foreground: 29 39% 17%;
+
+    --destructive: 0 60% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 20 15% 88%;
+    --input: 20 15% 85%;
+    --ring: 14 49% 54%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 20 18% 94%;
+    --sidebar-foreground: 29 39% 17%;
+    --sidebar-primary: 14 49% 54%;
+    --sidebar-primary-foreground: 0 13% 97%;
+    --sidebar-accent: 33 64% 60%;
+    --sidebar-accent-foreground: 29 39% 17%;
+    --sidebar-border: 20 15% 88%;
+    --sidebar-ring: 14 49% 54%;
+
+    --success: 145 50% 40%;
+    --success-foreground: 0 0% 98%;
+
+    --font-serif: 'Newsreader', Georgia, serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+  }
+
+  .dark {
+    --background: 12 20% 10%;
+    --foreground: 20 15% 88%;
+
+    --card: 15 18% 14%;
+    --card-foreground: 20 15% 88%;
+
+    --popover: 12 20% 12%;
+    --popover-foreground: 20 15% 88%;
+
+    --primary: 14 49% 54%;
+    --primary-foreground: 0 13% 97%;
+
+    --secondary: 15 15% 18%;
+    --secondary-foreground: 20 15% 88%;
+
+    --muted: 15 12% 20%;
+    --muted-foreground: 20 12% 55%;
+
+    --accent: 33 64% 60%;
+    --accent-foreground: 12 20% 10%;
+
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 15 12% 22%;
+    --input: 15 12% 25%;
+    --ring: 14 49% 54%;
+
+    --sidebar-background: 15 18% 12%;
+    --sidebar-foreground: 20 15% 88%;
+    --sidebar-primary: 14 49% 54%;
+    --sidebar-primary-foreground: 0 13% 97%;
+    --sidebar-accent: 33 64% 60%;
+    --sidebar-accent-foreground: 12 20% 10%;
+    --sidebar-border: 15 12% 22%;
+    --sidebar-ring: 14 49% 54%;
+
+    --success: 145 50% 35%;
+    --success-foreground: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Material Symbols config */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Lined paper background for journal */
+.lined-paper {
+  background-image: linear-gradient(hsl(var(--border)) 1px, transparent 1px);
+  background-size: 100% 2rem;
+  line-height: 2rem;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
